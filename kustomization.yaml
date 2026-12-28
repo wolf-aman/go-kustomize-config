@@ -6,4 +6,4 @@ resources:
 images:
 - name: dummy-image
   newName: ghcr.io/wolf-aman/go-api-app
-  newTag: 3d5c523
+  newTag: 188476a
